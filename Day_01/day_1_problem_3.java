@@ -1,4 +1,3 @@
-
 package Day_01;
 
 import java.util.Scanner;
@@ -8,12 +7,29 @@ public class day_1_problem_3 {
 
         Scanner sc = new Scanner(System.in);
         System.out.print("Current Date: ");
-        String date = sc.nextLine();
+        String date = sc.nextLine().trim();
         String[] parts = date.split("-");
 
-        int day = Integer.parseInt(parts[0]);
-        int month = Integer.parseInt(parts[1]);
-        int year = Integer.parseInt(parts[2]);
+        if (parts.length != 3) {
+            System.out.println("Invalid Date");
+            sc.close();
+            return;
+        }
+
+        int day;
+        int month;
+        int year;
+
+        try {
+            day = Integer.parseInt(parts[0]);
+            month = Integer.parseInt(parts[1]);
+            year = Integer.parseInt(parts[2]);
+        } catch (NumberFormatException e) {
+            System.out.println("Invalid Date");
+            sc.close();
+            return;
+        }
+
         int days = 0;
 
         if (month == 1 || month == 3 || month == 5 ||
