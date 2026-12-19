@@ -21,6 +21,7 @@ public class Warehouse_Four_Corner_Overlap_Rectangle_Checker {
         if (overlapWidth > 0 && overlapHeight > 0) {
             double area = overlapWidth * overlapHeight;
             System.out.print("Zones Overlap: Yes | Overlap Area: ");
+
             if (area == Math.floor(area)) {
                 System.out.println((long) area + " sq.m");
             } else {
