@@ -11,7 +11,7 @@ public class Exact_Change_Coin_and_Note_Minimum_Breakdown {
 
         int[] notes= {500,200,100,50,20,10,5,2,1};
 
-        System.out.println("Change Owed: " + change);
+        System.out.println("Change Owed: "+change);
 
         boolean first = true;
         for (int note : notes) {
@@ -22,7 +22,7 @@ public class Exact_Change_Coin_and_Note_Minimum_Breakdown {
                 if (!first) {
                     System.out.print(" | ");
                 }
-                System.out.print(note + "x" + count);
+                System.out.print(note+"x"+count);
                 first = false;
             }
         }
