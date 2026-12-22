@@ -5,14 +5,14 @@ import java.util.Scanner;
 public class day_1_problem_3 {
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
         System.out.print("Current Date: ");
-        String date = sc.nextLine().trim();
+        String date = scanner.nextLine().trim();
         String[] parts = date.split("-");
 
         if (parts.length != 3) {
             System.out.println("Invalid Date");
-            sc.close();
+            scanner.close();
             return;
         }
 
@@ -26,7 +26,7 @@ public class day_1_problem_3 {
             year = Integer.parseInt(parts[2]);
         } catch (NumberFormatException e) {
             System.out.println("Invalid Date");
-            sc.close();
+            scanner.close();
             return;
         }
 
@@ -50,7 +50,7 @@ public class day_1_problem_3 {
         }
         else {
             System.out.println("Invalid Date");
-            sc.close();
+            scanner.close();
             return;
         }
 
@@ -74,6 +74,6 @@ public class day_1_problem_3 {
                     day, month, year);
         }
 
-        sc.close();
+        scanner.close();
     }
 }
