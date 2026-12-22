@@ -15,11 +15,11 @@ public class Warehouse_Four_Corner_Overlap_Rectangle_Checker {
         double x4 = sc.nextDouble();
         double y4 = sc.nextDouble();
 
-        double overlapWidth = Math.min(x2, x4) - Math.max(x1, x3);
-        double overlapHeight = Math.min(y2, y4) - Math.max(y1, y3);
+        double width = Math.min(x2, x4) - Math.max(x1, x3);
+        double height = Math.min(y2, y4) - Math.max(y1, y3);
 
-        if (overlapWidth > 0 && overlapHeight > 0) {
-            double area = overlapWidth * overlapHeight;
+        if (width > 0 && height > 0) {
+            double area = width * height;
             System.out.print("Zones Overlap: Yes | Overlap Area: ");
 
             if (area == Math.floor(area)) {
