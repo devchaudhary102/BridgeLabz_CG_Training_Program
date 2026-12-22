@@ -6,15 +6,15 @@ public class Train_Arrival_24_Hour_Time_Addition_With_Day_Wrap {
 
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
 
         System.out.println("Enter departure time (HH:MM):");
-        String dep = sc.nextLine().trim();
+        String dep = scanner.nextLine().trim();
 
         String[] parts = dep.split(":");
 
         System.out.println("Enter journey duration in minutes:");
-        int duration = sc.nextInt();
+        int duration = scanner.nextInt();
 
         int hour = Integer.parseInt(parts[0]);
         int min = Integer.parseInt(parts[1]);
@@ -29,7 +29,7 @@ public class Train_Arrival_24_Hour_Time_Addition_With_Day_Wrap {
 
         System.out.printf("Arrival Time: %02d:%02d (+%d day)%n",hour1, remainMin2, days);
 
-        sc.close();
+        scanner.close();
     }
 }
 
