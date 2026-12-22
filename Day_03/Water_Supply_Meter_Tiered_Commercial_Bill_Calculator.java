@@ -2,8 +2,8 @@ package Day_03;
 import java.util.Scanner;
 public class Water_Supply_Meter_Tiered_Commercial_Bill_Calculator {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int usage = sc.nextInt();
+        Scanner scanner = new Scanner(System.in);
+        int usage = scanner.nextInt();
         double usageCharge = 0;
         double total;
 
@@ -31,7 +31,7 @@ public class Water_Supply_Meter_Tiered_Commercial_Bill_Calculator {
             usageCharge+=usage*15;
             System.out.println("Usage Charge: Rs "+usageCharge+"| Levy/Rebate : Rs 0.00 | Total: Rs"+usageCharge);
         }
-        sc.close();
+        scanner.close();
 
     }
 }
