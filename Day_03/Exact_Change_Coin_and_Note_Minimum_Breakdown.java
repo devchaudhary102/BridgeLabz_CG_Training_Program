@@ -4,9 +4,9 @@ import java.util.Scanner;
 
 public class Exact_Change_Coin_and_Note_Minimum_Breakdown {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        int paid = scanner.nextInt();
-        int fare = scanner.nextInt();
+        Scanner sc = new Scanner(System.in);
+        int paid = sc.nextInt();
+        int fare = sc.nextInt();
         int change = paid - fare;
 
         int[] notes= {500,200,100,50,20,10,5,2,1};
@@ -27,7 +27,7 @@ public class Exact_Change_Coin_and_Note_Minimum_Breakdown {
             }
         }
         System.out.println();
-        scanner.close();
+        sc.close();
     }
 }
 
